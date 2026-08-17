@@ -24,6 +24,10 @@ export const UserIdentification = ({ isOpen, onClose, onSuccess }: UserIdentific
     return re.test(email);
   };
 
+  const validateGmailDomain = (email: string): boolean => {
+    return email.toLowerCase().endsWith('@gmail.com');
+  };
+
   const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
     
